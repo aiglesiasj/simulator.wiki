@@ -1,2 +1,1 @@
-
-
+* [Components](https://github.com/aiglesiasj/simulator/wiki/Components-page)
