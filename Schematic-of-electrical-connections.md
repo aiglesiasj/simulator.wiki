@@ -1,4 +1,4 @@
-![](https://github.com/aiglesiasj/simulator/blob/master/Dazzling%20Bombul-Rottis.png)
+![](https://github.com/aiglesiasj/simulator/blob/master/Captura%20de%20pantalla%202018-10-29%20a%20las%2019.19.02.png)
 
 
 [Back](https://github.com/aiglesiasj/simulator/wiki/Index)
